@@ -1,0 +1,21 @@
+name: marmita_da_semana
+description: "Marmita da Semana: cardápio de 5 dias com receitas brasileiras de até 15 minutos e lista de compras automática. As calorias são estimativas para organização, não são prescrição individual."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Persistência local (modo offline primeiro: tudo fica no aparelho).
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
