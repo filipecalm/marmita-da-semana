@@ -37,7 +37,8 @@ class RecipeScreen extends StatelessWidget {
             ListTile(
               dense: true,
               contentPadding: EdgeInsets.zero,
-              leading: const Icon(Icons.circle, size: 8, color: AppColors.green),
+              leading:
+                  const Icon(Icons.circle, size: 8, color: AppColors.green),
               title: Text(ingredient.name),
               trailing: Text(
                 '${MenuService.formatQuantity(ingredient.quantity)} '

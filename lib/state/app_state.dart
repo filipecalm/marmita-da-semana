@@ -25,8 +25,7 @@ class AppState extends ChangeNotifier {
         checkedKeys,
       );
 
-  int get shoppingChecked =>
-      MenuService.checkedCount(shoppingList);
+  int get shoppingChecked => MenuService.checkedCount(shoppingList);
 
   double get shoppingProgressValue =>
       MenuService.shoppingProgress(shoppingList);

@@ -1,3 +1,4 @@
+import '../privacy.dart';
 import 'package:flutter/material.dart';
 
 import '../models/recipe.dart';
@@ -27,6 +28,10 @@ class HomeScreen extends StatelessWidget {
       appBar: AppBar(
         title: const Text('Marmita da Semana'),
         actions: <Widget>[
+          IconButton(
+              tooltip: 'Privacidade',
+              icon: const Icon(Icons.privacy_tip_outlined),
+              onPressed: () => showPrivacy(context)),
           IconButton(
             icon: const Icon(Icons.star),
             tooltip: 'Objetivo e plano',
@@ -117,8 +122,7 @@ class _DayCard extends StatelessWidget {
     return Card(
       child: ListTile(
         leading: CircleAvatar(
-          backgroundColor:
-              eaten ? AppColors.orange : AppColors.green,
+          backgroundColor: eaten ? AppColors.orange : AppColors.green,
           foregroundColor: Colors.white,
           child: Text(day.weekday.substring(0, 3)),
         ),

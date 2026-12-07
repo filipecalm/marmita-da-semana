@@ -29,8 +29,7 @@ class DietosAccount {
         'isPro': isPro,
       };
 
-  factory DietosAccount.fromJson(Map<String, dynamic> json) =>
-      DietosAccount(
+  factory DietosAccount.fromJson(Map<String, dynamic> json) => DietosAccount(
         userName: (json['userName'] as String?) ?? '',
         objective: (json['objective'] as String?) ?? objectiveLose,
         isPro: (json['isPro'] as bool?) ?? false,

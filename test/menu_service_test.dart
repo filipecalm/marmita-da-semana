@@ -23,8 +23,7 @@ void main() {
     }
   });
 
-  test('todas as receitas têm id único, até 15 minutos e dados completos',
-      () {
+  test('todas as receitas têm id único, até 15 minutos e dados completos', () {
     final List<Recipe> all = <Recipe>[
       ...MenuService.allRecipes(menuLose),
       ...MenuService.allRecipes(menuGain),
@@ -38,8 +37,7 @@ void main() {
       expect(recipe.caloriesEstimate, greaterThan(0), reason: recipe.id);
       expect(recipe.ingredients.length, greaterThanOrEqualTo(3),
           reason: recipe.id);
-      expect(recipe.steps.length, greaterThanOrEqualTo(3),
-          reason: recipe.id);
+      expect(recipe.steps.length, greaterThanOrEqualTo(3), reason: recipe.id);
       for (final Ingredient ingredient in recipe.ingredients) {
         expect(ingredient.quantity, greaterThan(0), reason: recipe.id);
         expect(ingredient.category, isNotEmpty, reason: recipe.id);
@@ -47,8 +45,7 @@ void main() {
     }
   });
 
-  test('a lista de compras do emagrecer tem 30 itens, sem chave repetida',
-      () {
+  test('a lista de compras do emagrecer tem 30 itens, sem chave repetida', () {
     final List<ShoppingItem> items = MenuService.shoppingList(menuLose);
     expect(items.length, 30);
     final Set<String> keys = items.map((ShoppingItem i) => i.key).toSet();
@@ -84,8 +81,7 @@ void main() {
     }
   });
 
-  test('os checks sobrevivem à troca de objetivo quando o item continua',
-      () {
+  test('os checks sobrevivem à troca de objetivo quando o item continua', () {
     final List<ShoppingItem> lose = MenuService.shoppingList(menuLose);
     final List<ShoppingItem> withChecks = MenuService.applyChecks(
       lose,
@@ -101,9 +97,8 @@ void main() {
     expect(MenuService.shoppingProgress(<ShoppingItem>[]), 0);
     final List<ShoppingItem> items = MenuService.shoppingList(menuLose);
     expect(MenuService.shoppingProgress(items), 0);
-    final List<ShoppingItem> allChecked = items
-        .map((ShoppingItem i) => i.copyWith(checked: true))
-        .toList();
+    final List<ShoppingItem> allChecked =
+        items.map((ShoppingItem i) => i.copyWith(checked: true)).toList();
     expect(MenuService.shoppingProgress(allChecked), 1);
   });
 
