@@ -30,15 +30,32 @@ const WeekMenu menuLose = WeekMenu(
         minutes: 15,
         caloriesEstimate: 480,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Peito de frango', quantity: 150, unit: 'g', category: catProtein),
-          Ingredient(name: 'Arroz integral', quantity: 1, unit: 'xícara', category: catGrains),
-          Ingredient(name: 'Alface', quantity: 4, unit: 'folhas', category: catVeg),
+          Ingredient(
+              name: 'Peito de frango',
+              quantity: 150,
+              unit: 'g',
+              category: catProtein),
+          Ingredient(
+              name: 'Arroz integral',
+              quantity: 1,
+              unit: 'xícara',
+              category: catGrains),
+          Ingredient(
+              name: 'Alface', quantity: 4, unit: 'folhas', category: catVeg),
           Ingredient(name: 'Tomate', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Cenoura', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Azeite', quantity: 1, unit: 'colher (sopa)', category: catSeasoning),
-          Ingredient(name: 'Limão', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Cenoura', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Azeite',
+              quantity: 1,
+              unit: 'colher (sopa)',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Limão', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Tempere o frango com alho amassado, sal e suco de limão.',
@@ -55,11 +72,21 @@ const WeekMenu menuLose = WeekMenu(
         caloriesEstimate: 280,
         ingredients: <Ingredient>[
           Ingredient(name: 'Ovo', quantity: 2, unit: 'un', category: catDairy),
-          Ingredient(name: 'Espinafre', quantity: 1, unit: 'xícara', category: catVeg),
+          Ingredient(
+              name: 'Espinafre', quantity: 1, unit: 'xícara', category: catVeg),
           Ingredient(name: 'Tomate', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Queijo branco', quantity: 30, unit: 'g', category: catDairy),
-          Ingredient(name: 'Azeite', quantity: 1, unit: 'colher (chá)', category: catSeasoning),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Queijo branco',
+              quantity: 30,
+              unit: 'g',
+              category: catDairy),
+          Ingredient(
+              name: 'Azeite',
+              quantity: 1,
+              unit: 'colher (chá)',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Bata os ovos com uma pitada de sal.',
@@ -78,14 +105,30 @@ const WeekMenu menuLose = WeekMenu(
         minutes: 15,
         caloriesEstimate: 450,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Filé de peixe', quantity: 150, unit: 'g', category: catProtein),
-          Ingredient(name: 'Batata-doce', quantity: 1, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Filé de peixe',
+              quantity: 150,
+              unit: 'g',
+              category: catProtein),
+          Ingredient(
+              name: 'Batata-doce', quantity: 1, unit: 'un', category: catVeg),
           Ingredient(name: 'Tomate', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Coentro', quantity: 1, unit: 'colher (sopa)', category: catSeasoning),
-          Ingredient(name: 'Limão', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Azeite', quantity: 1, unit: 'colher (sopa)', category: catSeasoning),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Coentro',
+              quantity: 1,
+              unit: 'colher (sopa)',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Limão', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Azeite',
+              quantity: 1,
+              unit: 'colher (sopa)',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Tempere o peixe com sal e suco de limão.',
@@ -101,14 +144,28 @@ const WeekMenu menuLose = WeekMenu(
         minutes: 15,
         caloriesEstimate: 300,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Peito de frango', quantity: 100, unit: 'g', category: catProtein),
-          Ingredient(name: 'Cenoura', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Abóbora', quantity: 1, unit: 'xícara', category: catVeg),
-          Ingredient(name: 'Chuchu', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
-          Ingredient(name: 'Cheiro-verde', quantity: 1, unit: 'colher (sopa)', category: catSeasoning),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Peito de frango',
+              quantity: 100,
+              unit: 'g',
+              category: catProtein),
+          Ingredient(
+              name: 'Cenoura', quantity: 1, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Abóbora', quantity: 1, unit: 'xícara', category: catVeg),
+          Ingredient(
+              name: 'Chuchu', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
+          Ingredient(
+              name: 'Cheiro-verde',
+              quantity: 1,
+              unit: 'colher (sopa)',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Cozinhe o frango com a cenoura, a abóbora e o chuchu por 10 minutos.',
@@ -127,14 +184,30 @@ const WeekMenu menuLose = WeekMenu(
         minutes: 15,
         caloriesEstimate: 520,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Patinho moído', quantity: 150, unit: 'g', category: catProtein),
-          Ingredient(name: 'Abóbora', quantity: 1, unit: 'xícara', category: catVeg),
-          Ingredient(name: 'Arroz branco', quantity: 1, unit: 'xícara', category: catGrains),
-          Ingredient(name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
+          Ingredient(
+              name: 'Patinho moído',
+              quantity: 150,
+              unit: 'g',
+              category: catProtein),
+          Ingredient(
+              name: 'Abóbora', quantity: 1, unit: 'xícara', category: catVeg),
+          Ingredient(
+              name: 'Arroz branco',
+              quantity: 1,
+              unit: 'xícara',
+              category: catGrains),
+          Ingredient(
+              name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
           Ingredient(name: 'Tomate', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Cheiro-verde', quantity: 1, unit: 'colher (sopa)', category: catSeasoning),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Cheiro-verde',
+              quantity: 1,
+              unit: 'colher (sopa)',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Refogue a cebola e o alho, junte a carne moída e doure.',
@@ -150,13 +223,28 @@ const WeekMenu menuLose = WeekMenu(
         minutes: 10,
         caloriesEstimate: 350,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Grão-de-bico cozido', quantity: 1, unit: 'xícara', category: catGrains),
-          Ingredient(name: 'Atum em lata', quantity: 1, unit: 'un', category: catProtein),
+          Ingredient(
+              name: 'Grão-de-bico cozido',
+              quantity: 1,
+              unit: 'xícara',
+              category: catGrains),
+          Ingredient(
+              name: 'Atum em lata',
+              quantity: 1,
+              unit: 'un',
+              category: catProtein),
           Ingredient(name: 'Tomate', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Cebola roxa', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Azeite', quantity: 1, unit: 'colher (sopa)', category: catSeasoning),
-          Ingredient(name: 'Limão', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Cebola roxa', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Azeite',
+              quantity: 1,
+              unit: 'colher (sopa)',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Limão', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Escorra o atum e o grão-de-bico.',
@@ -175,14 +263,33 @@ const WeekMenu menuLose = WeekMenu(
         minutes: 15,
         caloriesEstimate: 500,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Peito de frango', quantity: 150, unit: 'g', category: catProtein),
-          Ingredient(name: 'Iogurte natural', quantity: 1, unit: 'pote', category: catDairy),
-          Ingredient(name: 'Flocão de milho', quantity: 1, unit: 'xícara', category: catGrains),
+          Ingredient(
+              name: 'Peito de frango',
+              quantity: 150,
+              unit: 'g',
+              category: catProtein),
+          Ingredient(
+              name: 'Iogurte natural',
+              quantity: 1,
+              unit: 'pote',
+              category: catDairy),
+          Ingredient(
+              name: 'Flocão de milho',
+              quantity: 1,
+              unit: 'xícara',
+              category: catGrains),
           Ingredient(name: 'Tomate', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
-          Ingredient(name: 'Cheiro-verde', quantity: 1, unit: 'colher (sopa)', category: catSeasoning),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
+          Ingredient(
+              name: 'Cheiro-verde',
+              quantity: 1,
+              unit: 'colher (sopa)',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Hidrate o flocão com água e sal e leve à cuscuzeira por 5 minutos.',
@@ -198,13 +305,25 @@ const WeekMenu menuLose = WeekMenu(
         minutes: 15,
         caloriesEstimate: 320,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Abobrinha', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Patinho moído', quantity: 120, unit: 'g', category: catProtein),
+          Ingredient(
+              name: 'Abobrinha', quantity: 1, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Patinho moído',
+              quantity: 120,
+              unit: 'g',
+              category: catProtein),
           Ingredient(name: 'Tomate', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Queijo branco', quantity: 30, unit: 'g', category: catDairy),
-          Ingredient(name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Queijo branco',
+              quantity: 30,
+              unit: 'g',
+              category: catDairy),
+          Ingredient(
+              name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Corte a abobrinha ao meio e retire o miolo com uma colher.',
@@ -223,14 +342,33 @@ const WeekMenu menuLose = WeekMenu(
         minutes: 15,
         caloriesEstimate: 460,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Filé de peixe', quantity: 150, unit: 'g', category: catProtein),
-          Ingredient(name: 'Couve-flor', quantity: 1, unit: 'xícara', category: catVeg),
-          Ingredient(name: 'Feijão verde', quantity: 1, unit: 'xícara', category: catGrains),
+          Ingredient(
+              name: 'Filé de peixe',
+              quantity: 150,
+              unit: 'g',
+              category: catProtein),
+          Ingredient(
+              name: 'Couve-flor',
+              quantity: 1,
+              unit: 'xícara',
+              category: catVeg),
+          Ingredient(
+              name: 'Feijão verde',
+              quantity: 1,
+              unit: 'xícara',
+              category: catGrains),
           Ingredient(name: 'Tomate', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Azeite', quantity: 1, unit: 'colher (sopa)', category: catSeasoning),
-          Ingredient(name: 'Limão', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Azeite',
+              quantity: 1,
+              unit: 'colher (sopa)',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Limão', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Tempere o peixe com sal e limão e grelhe 5 minutos de cada lado.',
@@ -247,12 +385,23 @@ const WeekMenu menuLose = WeekMenu(
         caloriesEstimate: 300,
         ingredients: <Ingredient>[
           Ingredient(name: 'Ovo', quantity: 2, unit: 'un', category: catDairy),
-          Ingredient(name: 'Queijo branco', quantity: 40, unit: 'g', category: catDairy),
-          Ingredient(name: 'Alface', quantity: 4, unit: 'folhas', category: catVeg),
+          Ingredient(
+              name: 'Queijo branco',
+              quantity: 40,
+              unit: 'g',
+              category: catDairy),
+          Ingredient(
+              name: 'Alface', quantity: 4, unit: 'folhas', category: catVeg),
           Ingredient(name: 'Tomate', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Cenoura', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Azeite', quantity: 1, unit: 'colher (chá)', category: catSeasoning),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Cenoura', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Azeite',
+              quantity: 1,
+              unit: 'colher (chá)',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Bata os ovos com uma pitada de sal.',
@@ -279,15 +428,35 @@ const WeekMenu menuGain = WeekMenu(
         minutes: 15,
         caloriesEstimate: 750,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Peito de frango', quantity: 200, unit: 'g', category: catProtein),
-          Ingredient(name: 'Arroz branco', quantity: 1.5, unit: 'xícara', category: catGrains),
-          Ingredient(name: 'Feijão carioca', quantity: 1, unit: 'xícara', category: catGrains),
-          Ingredient(name: 'Batata-doce', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Alface', quantity: 4, unit: 'folhas', category: catVeg),
+          Ingredient(
+              name: 'Peito de frango',
+              quantity: 200,
+              unit: 'g',
+              category: catProtein),
+          Ingredient(
+              name: 'Arroz branco',
+              quantity: 1.5,
+              unit: 'xícara',
+              category: catGrains),
+          Ingredient(
+              name: 'Feijão carioca',
+              quantity: 1,
+              unit: 'xícara',
+              category: catGrains),
+          Ingredient(
+              name: 'Batata-doce', quantity: 1, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Alface', quantity: 4, unit: 'folhas', category: catVeg),
           Ingredient(name: 'Tomate', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Azeite', quantity: 1, unit: 'colher (sopa)', category: catSeasoning),
-          Ingredient(name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Azeite',
+              quantity: 1,
+              unit: 'colher (sopa)',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Tempere o frango com alho e sal e grelhe 5 minutos de cada lado.',
@@ -303,13 +472,32 @@ const WeekMenu menuGain = WeekMenu(
         minutes: 15,
         caloriesEstimate: 800,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Macarrão espaguete', quantity: 120, unit: 'g', category: catGrains),
-          Ingredient(name: 'Patinho moído', quantity: 150, unit: 'g', category: catProtein),
-          Ingredient(name: 'Molho de tomate', quantity: 0.5, unit: 'xícara', category: catSeasoning),
-          Ingredient(name: 'Queijo muçarela', quantity: 30, unit: 'g', category: catDairy),
-          Ingredient(name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Macarrão espaguete',
+              quantity: 120,
+              unit: 'g',
+              category: catGrains),
+          Ingredient(
+              name: 'Patinho moído',
+              quantity: 150,
+              unit: 'g',
+              category: catProtein),
+          Ingredient(
+              name: 'Molho de tomate',
+              quantity: 0.5,
+              unit: 'xícara',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Queijo muçarela',
+              quantity: 30,
+              unit: 'g',
+              category: catDairy),
+          Ingredient(
+              name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Cozinhe o macarrão em água com sal.',
@@ -328,15 +516,41 @@ const WeekMenu menuGain = WeekMenu(
         minutes: 15,
         caloriesEstimate: 820,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Bife de patinho', quantity: 180, unit: 'g', category: catProtein),
-          Ingredient(name: 'Arroz branco', quantity: 1.5, unit: 'xícara', category: catGrains),
-          Ingredient(name: 'Feijão carioca', quantity: 1, unit: 'xícara', category: catGrains),
-          Ingredient(name: 'Farinha de mandioca', quantity: 0.5, unit: 'xícara', category: catGrains),
+          Ingredient(
+              name: 'Bife de patinho',
+              quantity: 180,
+              unit: 'g',
+              category: catProtein),
+          Ingredient(
+              name: 'Arroz branco',
+              quantity: 1.5,
+              unit: 'xícara',
+              category: catGrains),
+          Ingredient(
+              name: 'Feijão carioca',
+              quantity: 1,
+              unit: 'xícara',
+              category: catGrains),
+          Ingredient(
+              name: 'Farinha de mandioca',
+              quantity: 0.5,
+              unit: 'xícara',
+              category: catGrains),
           Ingredient(name: 'Cebola', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
-          Ingredient(name: 'Banana-da-terra', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Manteiga', quantity: 1, unit: 'colher (sopa)', category: catDairy),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
+          Ingredient(
+              name: 'Banana-da-terra',
+              quantity: 0.5,
+              unit: 'un',
+              category: catVeg),
+          Ingredient(
+              name: 'Manteiga',
+              quantity: 1,
+              unit: 'colher (sopa)',
+              category: catDairy),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Tempere o bife com alho e sal e grelhe 4 minutos de cada lado.',
@@ -352,13 +566,27 @@ const WeekMenu menuGain = WeekMenu(
         minutes: 10,
         caloriesEstimate: 650,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Pão francês', quantity: 2, unit: 'un', category: catGrains),
-          Ingredient(name: 'Peito de frango', quantity: 120, unit: 'g', category: catProtein),
+          Ingredient(
+              name: 'Pão francês',
+              quantity: 2,
+              unit: 'un',
+              category: catGrains),
+          Ingredient(
+              name: 'Peito de frango',
+              quantity: 120,
+              unit: 'g',
+              category: catProtein),
           Ingredient(name: 'Ovo', quantity: 1, unit: 'un', category: catDairy),
-          Ingredient(name: 'Queijo muçarela', quantity: 30, unit: 'g', category: catDairy),
-          Ingredient(name: 'Alface', quantity: 2, unit: 'folhas', category: catVeg),
+          Ingredient(
+              name: 'Queijo muçarela',
+              quantity: 30,
+              unit: 'g',
+              category: catDairy),
+          Ingredient(
+              name: 'Alface', quantity: 2, unit: 'folhas', category: catVeg),
           Ingredient(name: 'Tomate', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Grelhe o frango temperado e corte em tiras.',
@@ -377,14 +605,37 @@ const WeekMenu menuGain = WeekMenu(
         minutes: 15,
         caloriesEstimate: 780,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Filé de peixe', quantity: 180, unit: 'g', category: catProtein),
-          Ingredient(name: 'Arroz branco', quantity: 1.5, unit: 'xícara', category: catGrains),
-          Ingredient(name: 'Feijão carioca', quantity: 1, unit: 'xícara', category: catGrains),
-          Ingredient(name: 'Batata inglesa', quantity: 2, unit: 'un', category: catVeg),
-          Ingredient(name: 'Leite', quantity: 0.5, unit: 'xícara', category: catDairy),
-          Ingredient(name: 'Manteiga', quantity: 1, unit: 'colher (sopa)', category: catDairy),
-          Ingredient(name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Filé de peixe',
+              quantity: 180,
+              unit: 'g',
+              category: catProtein),
+          Ingredient(
+              name: 'Arroz branco',
+              quantity: 1.5,
+              unit: 'xícara',
+              category: catGrains),
+          Ingredient(
+              name: 'Feijão carioca',
+              quantity: 1,
+              unit: 'xícara',
+              category: catGrains),
+          Ingredient(
+              name: 'Batata inglesa',
+              quantity: 2,
+              unit: 'un',
+              category: catVeg),
+          Ingredient(
+              name: 'Leite', quantity: 0.5, unit: 'xícara', category: catDairy),
+          Ingredient(
+              name: 'Manteiga',
+              quantity: 1,
+              unit: 'colher (sopa)',
+              category: catDairy),
+          Ingredient(
+              name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Cozinhe a batata inglesa e amasse com leite e manteiga.',
@@ -401,12 +652,26 @@ const WeekMenu menuGain = WeekMenu(
         caloriesEstimate: 600,
         ingredients: <Ingredient>[
           Ingredient(name: 'Ovo', quantity: 3, unit: 'un', category: catDairy),
-          Ingredient(name: 'Queijo muçarela', quantity: 40, unit: 'g', category: catDairy),
-          Ingredient(name: 'Pão francês', quantity: 1, unit: 'un', category: catGrains),
+          Ingredient(
+              name: 'Queijo muçarela',
+              quantity: 40,
+              unit: 'g',
+              category: catDairy),
+          Ingredient(
+              name: 'Pão francês',
+              quantity: 1,
+              unit: 'un',
+              category: catGrains),
           Ingredient(name: 'Tomate', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Manteiga', quantity: 1, unit: 'colher (chá)', category: catDairy),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Manteiga',
+              quantity: 1,
+              unit: 'colher (chá)',
+              category: catDairy),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Bata os 3 ovos com sal, tomate e cebola picados.',
@@ -425,14 +690,34 @@ const WeekMenu menuGain = WeekMenu(
         minutes: 15,
         caloriesEstimate: 800,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Acém em cubos', quantity: 180, unit: 'g', category: catProtein),
-          Ingredient(name: 'Arroz branco', quantity: 1.5, unit: 'xícara', category: catGrains),
-          Ingredient(name: 'Feijão carioca', quantity: 1, unit: 'xícara', category: catGrains),
-          Ingredient(name: 'Macaxeira', quantity: 1, unit: 'xícara', category: catVeg),
-          Ingredient(name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
-          Ingredient(name: 'Cheiro-verde', quantity: 1, unit: 'colher (sopa)', category: catSeasoning),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Acém em cubos',
+              quantity: 180,
+              unit: 'g',
+              category: catProtein),
+          Ingredient(
+              name: 'Arroz branco',
+              quantity: 1.5,
+              unit: 'xícara',
+              category: catGrains),
+          Ingredient(
+              name: 'Feijão carioca',
+              quantity: 1,
+              unit: 'xícara',
+              category: catGrains),
+          Ingredient(
+              name: 'Macaxeira', quantity: 1, unit: 'xícara', category: catVeg),
+          Ingredient(
+              name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
+          Ingredient(
+              name: 'Cheiro-verde',
+              quantity: 1,
+              unit: 'colher (sopa)',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Doure os cubos de acém com alho e cebola na panela de pressão.',
@@ -448,12 +733,25 @@ const WeekMenu menuGain = WeekMenu(
         minutes: 10,
         caloriesEstimate: 550,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Flocão de milho', quantity: 1.5, unit: 'xícara', category: catGrains),
+          Ingredient(
+              name: 'Flocão de milho',
+              quantity: 1.5,
+              unit: 'xícara',
+              category: catGrains),
           Ingredient(name: 'Ovo', quantity: 2, unit: 'un', category: catDairy),
-          Ingredient(name: 'Queijo coalho', quantity: 50, unit: 'g', category: catDairy),
-          Ingredient(name: 'Manteiga', quantity: 1, unit: 'colher (sopa)', category: catDairy),
+          Ingredient(
+              name: 'Queijo coalho',
+              quantity: 50,
+              unit: 'g',
+              category: catDairy),
+          Ingredient(
+              name: 'Manteiga',
+              quantity: 1,
+              unit: 'colher (sopa)',
+              category: catDairy),
           Ingredient(name: 'Tomate', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Hidrate o flocão com água e sal e leve à cuscuzeira por 5 minutos.',
@@ -472,14 +770,37 @@ const WeekMenu menuGain = WeekMenu(
         minutes: 15,
         caloriesEstimate: 780,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Peito de frango', quantity: 200, unit: 'g', category: catProtein),
-          Ingredient(name: 'Arroz branco', quantity: 1.5, unit: 'xícara', category: catGrains),
-          Ingredient(name: 'Feijão carioca', quantity: 1, unit: 'xícara', category: catGrains),
-          Ingredient(name: 'Batata inglesa', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
-          Ingredient(name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
-          Ingredient(name: 'Cheiro-verde', quantity: 1, unit: 'colher (sopa)', category: catSeasoning),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Peito de frango',
+              quantity: 200,
+              unit: 'g',
+              category: catProtein),
+          Ingredient(
+              name: 'Arroz branco',
+              quantity: 1.5,
+              unit: 'xícara',
+              category: catGrains),
+          Ingredient(
+              name: 'Feijão carioca',
+              quantity: 1,
+              unit: 'xícara',
+              category: catGrains),
+          Ingredient(
+              name: 'Batata inglesa',
+              quantity: 1,
+              unit: 'un',
+              category: catVeg),
+          Ingredient(
+              name: 'Cebola', quantity: 0.5, unit: 'un', category: catVeg),
+          Ingredient(
+              name: 'Alho', quantity: 1, unit: 'dente', category: catSeasoning),
+          Ingredient(
+              name: 'Cheiro-verde',
+              quantity: 1,
+              unit: 'colher (sopa)',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Tempere o frango com alho e sal e grelhe 5 minutos de cada lado.',
@@ -495,12 +816,29 @@ const WeekMenu menuGain = WeekMenu(
         minutes: 10,
         caloriesEstimate: 600,
         ingredients: <Ingredient>[
-          Ingredient(name: 'Goma de tapioca', quantity: 1, unit: 'xícara', category: catGrains),
-          Ingredient(name: 'Peito de frango', quantity: 120, unit: 'g', category: catProtein),
-          Ingredient(name: 'Queijo muçarela', quantity: 40, unit: 'g', category: catDairy),
+          Ingredient(
+              name: 'Goma de tapioca',
+              quantity: 1,
+              unit: 'xícara',
+              category: catGrains),
+          Ingredient(
+              name: 'Peito de frango',
+              quantity: 120,
+              unit: 'g',
+              category: catProtein),
+          Ingredient(
+              name: 'Queijo muçarela',
+              quantity: 40,
+              unit: 'g',
+              category: catDairy),
           Ingredient(name: 'Tomate', quantity: 1, unit: 'un', category: catVeg),
-          Ingredient(name: 'Orégano', quantity: 1, unit: 'pitada', category: catSeasoning),
-          Ingredient(name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
+          Ingredient(
+              name: 'Orégano',
+              quantity: 1,
+              unit: 'pitada',
+              category: catSeasoning),
+          Ingredient(
+              name: 'Sal', quantity: 1, unit: 'pitada', category: catSeasoning),
         ],
         steps: <String>[
           'Grelhe o frango temperado e desfie.',

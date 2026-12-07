@@ -31,7 +31,8 @@ class AppTheme {
             backgroundColor: AppColors.green,
             foregroundColor: Colors.white,
             padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 20),
-            textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+            textStyle:
+                const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
           ),
         ),
         floatingActionButtonTheme: const FloatingActionButtonThemeData(

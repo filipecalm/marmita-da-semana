@@ -30,7 +30,9 @@ class DayScreen extends StatelessWidget {
             onPressed: () => state.toggleEatenDay(dayIndex),
             icon: Icon(eaten ? Icons.check_circle : Icons.check_circle_outline),
             label: Text(
-              eaten ? 'Comi a marmita  •  tocar para desfazer' : 'Comi a marmita',
+              eaten
+                  ? 'Comi a marmita  •  tocar para desfazer'
+                  : 'Comi a marmita',
             ),
           ),
           const SizedBox(height: 12),
