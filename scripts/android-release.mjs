@@ -83,8 +83,16 @@ async function responseJson(response,label) {
   if(!response.ok) throw Error(label+' falhou: HTTP '+response.status+' '+(data.error?.message||data.error_description||'consulte permissões/configuração'));
   return data;
 }
+export function playCredentials(options, env=process.env) {
+  const explicit=options['service-account'] || env.GOOGLE_APPLICATION_CREDENTIALS;
+  if(explicit) return explicit;
+  if(options.package==='com.filipecalm.marmitadasemana' && env.LOCALAPPDATA) {
+    return path.join(env.LOCALAPPDATA,'AlmeidaTech','Play','publisher.json');
+  }
+}
+
 export async function submitPlay(options,aab,{request=fetch,readFile=fs.readFile,now=()=>Math.floor(Date.now()/1000)}={}) {
-  const credentials=options['service-account']||process.env.GOOGLE_APPLICATION_CREDENTIALS;
+  const credentials=playCredentials(options);
   if(!credentials) throw Error('Informe --service-account ou GOOGLE_APPLICATION_CREDENTIALS.');
   const key=JSON.parse(await readFile(credentials,'utf8'));
   if(key.type!=='service_account'||!key.client_email||!key.private_key) throw Error('Credencial de conta de serviço inválida.');
@@ -122,7 +130,11 @@ export async function main(args) {
     return;
   }
   if(options.push) {console.log(JSON.stringify(await pushMain(options),null,2)); return;}
-  if(!options['dry-run']&&options['submit-play']&&!options['service-account']&&!process.env.GOOGLE_APPLICATION_CREDENTIALS) throw Error('Falta credencial da Google Play; build não iniciado.');
+  if(!options['dry-run'] && options['submit-play']) {
+    const credentials=playCredentials(options);
+    if(!credentials) throw Error('Falta credencial da Google Play. Build não iniciado.');
+    await fs.access(credentials);
+  }
   const artifacts=await buildLocal(options);
   if(options['dry-run']||options['build-local']) {console.log(JSON.stringify(artifacts,null,2)); return;}
   if(options['submit-play']) console.log(JSON.stringify(await submitPlay(options,artifacts.aab),null,2));

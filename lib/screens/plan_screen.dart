@@ -117,7 +117,7 @@ class _PlanScreenState extends State<PlanScreen> {
             onChanged: (bool value) => state.setProForTest(value),
             title: const Text('Pro ativado (para teste)'),
             subtitle: const Text(
-              'A cobrança ainda não está ligada neste MVP. '
+              'A assinatura ainda não está disponível. Nenhuma cobrança será feita. '
               'O botão só marca a conta como Pro para testar.',
             ),
           ),
